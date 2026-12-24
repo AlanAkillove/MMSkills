@@ -1,6 +1,6 @@
 # quality_evidence（可选，仅在跨越质量边界时使用）
-
-```yaml
+#
+# reviewed 只在 audit/review 的 artifact_hash 与当前产物一致且无 P0/P1 未关闭时成立。
 quality_evidence:
   artifact_id: null
   artifact_hash: null
@@ -21,6 +21,3 @@ quality_evidence:
   human_decision:
     status: pending | confirmed
     decision_id: null
-```
-
-`reviewed` 只在 audit/review 的 `artifact_hash` 与当前产物一致且无 P0/P1 未关闭时成立。
